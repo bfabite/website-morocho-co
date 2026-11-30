@@ -1,0 +1,218 @@
+{
+  "Nav": {
+    "services": "Servicios",
+    "about": "Quiénes somos",
+    "contact": "Contacto",
+    "estimate": "Solicitar presupuesto",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma"
+  },
+  "Home": {
+    "heroTitle": "Construcción, restauración y framing en Ecuador",
+    "heroSubtitle": "Estructuras de madera, dirección de obra, techos y remodelación. También trabajamos en Connecticut.",
+    "heroImageAlt": "Casa con estructura de madera en construcción",
+    "servicesTitle": "Nuestros servicios",
+    "servicesLede": "Framing, restauración y los oficios que mantienen una casa en pie en Ecuador y en Connecticut.",
+    "marketsEyebrow": "Dos lugares, un equipo",
+    "marketsTitle": "Ecuador y Connecticut",
+    "connecticutTitle": "Connecticut",
+    "connecticutBody": "Estructura de madera, techos, remodelación, restauración y reparaciones de emergencia para casas en todo el estado.",
+    "ecuadorTitle": "Ecuador",
+    "ecuadorBody": "Construcción, restauración y estructuras de madera para viviendas y obras menores, con el mismo equipo que trabaja en Connecticut.",
+    "aboutEyebrow": "La empresa",
+    "aboutTitle": "Constructores para la estructura, el techo y la reparación",
+    "aboutBody": "Morocho Construction trabaja en lo que tiene que quedar bien: la estructura de madera, el techo y las reparaciones que no pueden esperar. Atendemos obras en Ecuador y en Connecticut.",
+    "aboutLink": "Quiénes somos"
+  },
+  "Cta": {
+    "title": "Cuéntenos la obra",
+    "body": "Indique la zona, el servicio y lo que necesita la casa. Respondemos con el siguiente paso para el presupuesto.",
+    "button": "Solicitar presupuesto"
+  },
+  "Footer": {
+    "blurb": "Estructura de madera, construcción, restauración y reparaciones para clientes en Ecuador y Connecticut.",
+    "navigate": "Navegación",
+    "services": "Servicios",
+    "areas": "Zonas",
+    "contact": "Contacto",
+    "connecticut": "Connecticut, Estados Unidos",
+    "ecuador": "Ecuador",
+    "placeholder": "El teléfono y el correo de este boceto son de ejemplo.",
+    "rights": "Morocho Construction. Todos los derechos reservados.",
+    "credits": "Fotos de este boceto: Jaksmata y Riisipuuro, CC BY-SA 3.0, vía Wikimedia Commons. Las demás son de Unsplash. Se cambiarán por fotos de obra."
+  },
+  "Meta": {
+    "home": {
+      "title": "Construcción, restauración y framing en Ecuador",
+      "description": "Morocho Construction hace construcción, restauración, estructuras de madera, techos y reparaciones en Ecuador, y también trabaja en Connecticut."
+    },
+    "services": {
+      "title": "Servicios de construcción en Ecuador",
+      "description": "Estructura de madera, dirección de obra, techos, remodelación, restauración y reparaciones de emergencia de Morocho Construction en Ecuador y Connecticut."
+    },
+    "about": {
+      "title": "Quiénes somos",
+      "description": "Morocho Construction es una empresa de construcción, restauración y framing que trabaja con clientes en Ecuador y en Connecticut."
+    },
+    "contact": {
+      "title": "Contacto",
+      "description": "Contacte a Morocho Construction por construcción, restauración, framing, techos o reparaciones en Ecuador o Connecticut."
+    },
+    "estimate": {
+      "title": "Solicitar un presupuesto de construcción",
+      "description": "Pida un presupuesto de estructura de madera, dirección de obra, techos, remodelación, restauración o reparaciones en Ecuador o Connecticut."
+    },
+    "wood-framing": {
+      "title": "Estructura de madera en Ecuador",
+      "description": "Framing y estructura de madera para casas nuevas, ampliaciones y reparaciones estructurales en Ecuador, con el mismo servicio en Connecticut."
+    },
+    "construction-management": {
+      "title": "Dirección de obra en Ecuador",
+      "description": "Diseño y dirección de obra para viviendas en Ecuador y Connecticut, desde los planos hasta los oficios en el sitio."
+    },
+    "roofing-remodeling": {
+      "title": "Techos, remodelación y restauración en Ecuador",
+      "description": "Techos, remodelación y restauración de viviendas en Ecuador y Connecticut, incluidas cubiertas y espacios que hay que reconstruir."
+    },
+    "emergency-repairs": {
+      "title": "Reparaciones de emergencia en Ecuador",
+      "description": "Reparaciones de emergencia por lluvia, filtraciones y estructuras inseguras en Ecuador y Connecticut. Morocho Construction estabiliza la casa y planifica el arreglo definitivo."
+    }
+  },
+  "Services": {
+    "indexEyebrow": "Qué hacemos",
+    "indexTitle": "Servicios de construcción en Ecuador",
+    "indexLede": "Cuatro servicios cubren el trabajo en Ecuador y en Connecticut: estructura de madera, dirección de obra, techos con remodelación y restauración, y reparaciones de emergencia.",
+    "related": "Otros servicios",
+    "items": {
+      "wood-framing": {
+        "title": "Estructura de madera",
+        "summary": "Muros, entrepisos y cubiertas en madera para obra nueva y para casas cuya estructura hay que rehacer.",
+        "imageAlt": "Muro de pies derechos de madera durante el armado",
+        "lede": "La estructura es el esqueleto de la casa. La armamos a escuadra y la rehacemos donde el tiempo o una reparación mala le quitó fuerza a la madera.",
+        "paragraphs": [
+          "En Ecuador, el framing tiene que responder al clima y a la forma en que se construye en cada lugar. Morocho Construction arma casas nuevas y ampliaciones, y reemplaza la estructura donde la humedad, el asentamiento o una obra anterior dejaron la madera débil.",
+          "Trazamos el trabajo desde los planos, colocamos la madera y dejamos los vanos derechos para que los oficios que siguen encuentren una superficie pareja. Si hay que abrir un muro o un entrepiso, apuntalamos primero para que el resto de la casa no se mueva.",
+          "El mismo equipo arma estructuras en Connecticut. Allí la nieve, el viento y las casas antiguas cambian el detalle, y el trabajo sigue la práctica local. Si compara una obra en Ecuador con otra en Connecticut, pídanos ver el sitio antes de encargar la madera."
+        ]
+      },
+      "construction-management": {
+        "title": "Diseño y dirección de obra",
+        "summary": "Alguien en la obra que mantiene los planos, el orden y los oficios mirando la misma casa.",
+        "imageAlt": "Revisión de planos de una vivienda",
+        "lede": "Unos planos claros y una persona que se queda en la obra evitan que la estructura, el techo y los acabados se estorben.",
+        "paragraphs": [
+          "El diseño y la dirección de obra convierten un esquema en una secuencia de trabajo. Revisamos los planos con usted, marcamos lo que de verdad van a pedir la estructura y el techo, y ordenamos los oficios para que un equipo no deshaga lo del anterior.",
+          "En Ecuador eso significa coordinar materiales, cuadrillas y el calendario del lugar. En Connecticut es la misma disciplina con una casa existente, las inspecciones y el clima.",
+          "Sigue habiendo una línea directa con quien hace el trabajo. Aquí dirigir no es acumular informes. Es saber qué muro carga y cuándo la cubierta tiene que quedar cerrada a la lluvia."
+        ]
+      },
+      "roofing-remodeling": {
+        "title": "Techos, remodelación y restauración",
+        "summary": "Cubiertas, ambientes y la reparación cuidadosa de casas que vale la pena conservar.",
+        "imageAlt": "Techo de tejas asfálticas en una vivienda",
+        "lede": "Un techo que bota el agua y una remodelación que respeta la estructura separan una casa habitable de una que se parcha sin fin.",
+        "paragraphs": [
+          "Instalamos y reparamos techos de vivienda, y atamos ese trabajo a la remodelación de abajo: cocinas, baños, ampliaciones y cuartos que quedaron mal cerrados. La restauración entra en este servicio cuando la meta es conservar la casa, no reemplazarla.",
+          "En Ecuador la lluvia marca gran parte de este oficio. Miramos la base del techo, los flashings y la estructura bajo la filtración antes de hablar de una cubierta nueva. Un techo nuevo sobre un entablado podrido no dura.",
+          "En Connecticut el hielo y el viento empujan el mismo criterio. Restauramos lo que se puede salvar, cambiamos lo que no, y dejamos la casa cerrada al clima antes de volver a colocar los acabados."
+        ]
+      },
+      "emergency-repairs": {
+        "title": "Reparaciones de emergencia",
+        "summary": "Dejar la casa segura después de una lluvia fuerte, una filtración o una falla en la estructura, y luego planear el arreglo que permanece.",
+        "imageAlt": "Interior de una casa abierto durante una reparación estructural",
+        "lede": "Cuando se abre un techo o se mueve un muro, lo primero es frenar el daño. Lo segundo es una reparación que siga en pie el año que viene.",
+        "paragraphs": [
+          "Las reparaciones de emergencia cubren aperturas por temporal, filtraciones activas y estructuras que ya no es seguro dejar así. Cerramos la casa al agua, apuntalamos lo que hay que sostener y protegemos los ambientes que siguen en uso.",
+          "En Ecuador las lluvias fuertes hacen de esto un llamado habitual. En Connecticut el invierno y el viento de la costa hacen lo mismo con techos y muros. Díganos qué falló, dónde está la casa y si alguien sigue viviendo en ella.",
+          "Una cubierta temporal no es el trabajo terminado. Cuando la casa está estable, cotizamos la estructura, el techo o la restauración definitivos para que no se quede viviendo bajo un parche."
+        ]
+      }
+    }
+  },
+  "About": {
+    "eyebrow": "Quiénes somos",
+    "title": "Una empresa de construcción para Ecuador y Connecticut",
+    "lede": "Morocho Construction construye, restaura y arma estructuras de madera para clientes en los dos lugares. Esta página es el primer boceto de esa historia.",
+    "draftNote": "Esta historia de la empresa es un borrador del primer boceto. Se reescribirá cuando llegue el manual de marca.",
+    "storyTitle": "El oficio",
+    "story": [
+      "Nos tomamos en serio la parte estructural de una casa: la madera, el techo que la cubre y las reparaciones que aparecen cuando alguna de las dos falla. La remodelación y la restauración se apoyan en ese mismo trabajo, porque un ambiente nuevo vale lo que vale la estructura que lo carga.",
+      "Los clientes llegan desde Ecuador y desde Connecticut. El equipo conoce los dos lugares, así una familia que vive en uno y tiene una casa en el otro puede hablar con la misma empresa."
+    ],
+    "craftTitle": "Cómo tomamos una obra",
+    "craft": [
+      "Empezamos por la casa tal como está. Eso es mirar la estructura, el techo y el agua antes de hablar de acabados. Si algo es inseguro, lo decimos y lo estabilizamos primero.",
+      "El presupuesto nombra el servicio, el lugar y el alcance que se puede ver. Si al abrir un muro cambia el trabajo, nos detenemos y se lo decimos antes de cortar madera de más."
+    ],
+    "areasTitle": "Dónde está la obra",
+    "connecticut": "En Connecticut armamos estructuras, cambiamos techos, remodelamos, restauramos y atendemos emergencias en viviendas de todo el estado.",
+    "ecuador": "En Ecuador construimos, restauramos y hacemos framing, y llevamos la misma secuencia de trabajo a las obras de allá."
+  },
+  "Contact": {
+    "eyebrow": "Contacto",
+    "title": "Hable con Morocho Construction",
+    "lede": "Escríbanos desde Ecuador o desde Connecticut. Cuéntenos la ciudad, el servicio y qué está pasando con la casa.",
+    "note": "Los teléfonos y el correo de esta página son de ejemplo para el boceto. Se reemplazarán por los datos reales de la empresa.",
+    "connecticut": "Connecticut, Estados Unidos",
+    "ecuador": "Ecuador",
+    "phoneLabel": "Teléfono",
+    "emailLabel": "Correo"
+  },
+  "ContactForm": {
+    "name": "Nombre",
+    "email": "Correo",
+    "phone": "Teléfono",
+    "zone": "¿Dónde está la obra?",
+    "message": "Mensaje",
+    "submit": "Enviar mensaje",
+    "zonePlaceholder": "Elija un lugar",
+    "connecticut": "Connecticut",
+    "ecuador": "Ecuador",
+    "successTitle": "Mensaje listo",
+    "successBody": "Este boceto revisa el formulario y se detiene aquí. El envío por correo se conectará cuando la empresa tenga dominio y buzón.",
+    "errors": {
+      "name": "Escriba su nombre.",
+      "email": "Escriba un correo válido.",
+      "phone": "Escriba un teléfono.",
+      "zone": "Elija Connecticut o Ecuador.",
+      "message": "Escriba al menos una descripción corta de la obra."
+    }
+  },
+  "Estimate": {
+    "eyebrow": "Presupuesto",
+    "title": "Solicitar un presupuesto",
+    "lede": "Indique el servicio, si la casa está en Ecuador o en Connecticut, y qué hay que hacer. Con eso preparamos la siguiente conversación."
+  },
+  "EstimateForm": {
+    "name": "Nombre",
+    "email": "Correo",
+    "phone": "Teléfono",
+    "zone": "Ubicación de la obra",
+    "service": "Servicio",
+    "city": "Ciudad",
+    "message": "Describa la obra",
+    "submit": "Solicitar presupuesto",
+    "zonePlaceholder": "Elija un lugar",
+    "servicePlaceholder": "Elija un servicio",
+    "connecticut": "Connecticut",
+    "ecuador": "Ecuador",
+    "successTitle": "Solicitud registrada",
+    "successBody": "Este boceto valida la solicitud y muestra esta confirmación. Todavía no envía correo. Ese paso espera un buzón real.",
+    "errors": {
+      "name": "Escriba su nombre.",
+      "email": "Escriba un correo válido.",
+      "phone": "Escriba un teléfono.",
+      "zone": "Elija Connecticut o Ecuador.",
+      "service": "Elija un servicio.",
+      "message": "Describa la obra en unas frases."
+    }
+  },
+  "NotFound": {
+    "title": "Página no encontrada",
+    "body": "Esa dirección no está en el sitio. Vuelva al inicio o revise los servicios.",
+    "home": "Volver al inicio"
+  }
+}

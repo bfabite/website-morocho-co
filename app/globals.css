@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #1d1d1b;
+  --paper: #fefdfd;
+  --navy: #18324b;
+  --sand: #ccaf88;
+  --forest: #35493a;
+  --clay: #84513d;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-navy: var(--navy);
+  --color-sand: var(--sand);
+  --color-forest: var(--forest);
+  --color-clay: var(--clay);
+  --font-sans: var(--font-source);
+  --font-display: var(--font-outfit);
+}
+
+@layer base {
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-source), sans-serif;
+    color-scheme: light;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), sans-serif;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--sand);
+    outline-offset: 3px;
+  }
+}

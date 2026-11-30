@@ -1,0 +1,218 @@
+{
+  "Nav": {
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "estimate": "Request an Estimate",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language"
+  },
+  "Home": {
+    "heroTitle": "Wood Framing in Connecticut",
+    "heroSubtitle": "Wood framing, construction management, roofing, and remodeling.",
+    "heroImageAlt": "Wood-framed house under construction",
+    "servicesTitle": "Our Services",
+    "servicesLede": "Framing, restoration, and the trades that keep a house sound in Connecticut and Ecuador.",
+    "marketsEyebrow": "Two places, one crew",
+    "marketsTitle": "Connecticut and Ecuador",
+    "connecticutTitle": "Connecticut",
+    "connecticutBody": "Wood framing, roofing, remodeling, restoration, and emergency repairs for houses across the state.",
+    "ecuadorTitle": "Ecuador",
+    "ecuadorBody": "Construction, restoration, and wood framing for homes and small projects, with the same crew that works in Connecticut.",
+    "aboutEyebrow": "The company",
+    "aboutTitle": "Builders for the frame, the roof, and the repair",
+    "aboutBody": "Morocho Construction works on the parts of a house that have to be right: the wood frame, the roof, and the repairs that cannot wait. We take projects in Connecticut and in Ecuador.",
+    "aboutLink": "Who we are"
+  },
+  "Cta": {
+    "title": "Tell us about the project",
+    "body": "Share the address area, the service, and what the house needs. We reply with the next step for an estimate.",
+    "button": "Request an Estimate"
+  },
+  "Footer": {
+    "blurb": "Wood framing, construction, restoration, and repairs for clients in Connecticut and Ecuador.",
+    "navigate": "Navigate",
+    "services": "Services",
+    "areas": "Areas",
+    "contact": "Contact",
+    "connecticut": "Connecticut, United States",
+    "ecuador": "Ecuador",
+    "placeholder": "Phone and email on this draft are placeholders.",
+    "rights": "Morocho Construction. All rights reserved.",
+    "credits": "Draft photos: Jaksmata and Riisipuuro, CC BY-SA 3.0, via Wikimedia Commons. Other photos from Unsplash. They will be replaced with project photos."
+  },
+  "Meta": {
+    "home": {
+      "title": "Wood Framing in Connecticut",
+      "description": "Morocho Construction provides wood framing, construction management, roofing, remodeling, restoration, and emergency repairs in Connecticut and Ecuador."
+    },
+    "services": {
+      "title": "Construction Services in Connecticut",
+      "description": "Wood framing, design and construction management, roofing, remodeling, restoration, and emergency repairs from Morocho Construction in Connecticut and Ecuador."
+    },
+    "about": {
+      "title": "About",
+      "description": "Morocho Construction is a building company for wood framing, restoration, and repairs, working with clients in Connecticut and Ecuador."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contact Morocho Construction about wood framing, restoration, roofing, or repairs in Connecticut or Ecuador."
+    },
+    "estimate": {
+      "title": "Request a Construction Estimate",
+      "description": "Request an estimate for wood framing, construction management, roofing, remodeling, restoration, or emergency repairs in Connecticut or Ecuador."
+    },
+    "wood-framing": {
+      "title": "Wood Framing Contractor in Connecticut",
+      "description": "Wood framing for new houses, additions, and structural repairs in Connecticut, with the same service available for projects in Ecuador."
+    },
+    "construction-management": {
+      "title": "Design and Construction Management in Connecticut",
+      "description": "Design coordination and construction management for residential projects in Connecticut and Ecuador, from plans through the trades on site."
+    },
+    "roofing-remodeling": {
+      "title": "Roofing, Remodeling, and Restoration in Connecticut",
+      "description": "Roofing, remodeling, and restoration for houses in Connecticut and Ecuador, including shingle roofs and rooms that need to be rebuilt."
+    },
+    "emergency-repairs": {
+      "title": "Emergency Home Repairs in Connecticut",
+      "description": "Emergency repairs for storm damage, leaks, and unsafe framing in Connecticut and Ecuador. Morocho Construction stabilizes the house and plans the permanent fix."
+    }
+  },
+  "Services": {
+    "indexEyebrow": "What we do",
+    "indexTitle": "Construction services in Connecticut",
+    "indexLede": "Four services cover the work we take in Connecticut and in Ecuador: wood framing, construction management, roofing with remodeling and restoration, and emergency repairs.",
+    "related": "Other services",
+    "items": {
+      "wood-framing": {
+        "title": "Wood Framing",
+        "summary": "Walls, floors, and roofs framed in wood for new work and for houses that need the structure rebuilt.",
+        "imageAlt": "Wood stud wall during residential framing",
+        "lede": "The frame is the skeleton of the house. We build it square, and we rebuild it where age or a bad repair has taken the strength out of the lumber.",
+        "paragraphs": [
+          "Wood framing in Connecticut has to carry snow, stand up to wind, and meet the way older houses were put together. Morocho Construction frames new homes and additions, and we replace framing where rot, settling, or an earlier renovation left the structure weak.",
+          "We lay the work out from the plans, set the lumber, and keep openings true so the trades that follow have a straight surface. When a wall has to come out or a floor has to be opened, we shore the house first so the rest of the building stays stable.",
+          "The same framing crew works in Ecuador. The climate and the local building habits change the details, and the layout follows the practice of the place. If you are comparing a Connecticut project with one in Ecuador, ask us to walk the site before anyone orders lumber."
+        ]
+      },
+      "construction-management": {
+        "title": "Design & Construction Management",
+        "summary": "Someone on the job who keeps the plans, the schedule, and the trades pointed at the same house.",
+        "imageAlt": "Architect reviewing residential construction drawings",
+        "lede": "A clear set of drawings and a person who stays with the job keep framing, roofing, and finishes from fighting each other.",
+        "paragraphs": [
+          "Design and construction management is how we turn a sketch into a sequence of work. We review the plans with you, flag what the frame and the roof will actually require, and keep the order of trades so one crew is not undoing the last.",
+          "On a Connecticut house that can mean coordinating an addition with the existing structure, the inspections, and the weather. In Ecuador it means the same discipline with local materials, local crews, and a different calendar.",
+          "You still get a direct line to the people doing the work. Management here is not a stack of reports. It is the person who knows which wall is load-bearing and when the roof has to be dried in."
+        ]
+      },
+      "roofing-remodeling": {
+        "title": "Roofing, Remodeling & Restoration",
+        "summary": "Roofs, rooms, and the careful repair of houses that are worth keeping.",
+        "imageAlt": "Shingle roof on a residential house",
+        "lede": "A roof that sheds water and a remodel that respects the frame are the difference between a house you can live in and one you keep patching.",
+        "paragraphs": [
+          "We install and repair residential roofs, then tie that work to the remodeling underneath: kitchens, baths, additions, and rooms that were closed up badly the last time. Restoration is part of this service when the goal is to keep the house, not replace it.",
+          "In Connecticut, ice, wind, and older shingle roofs drive a lot of this work. We look at the deck, the flashing, and the framing under the leak before we talk about a new surface. A new roof on a soft deck does not last.",
+          "In Ecuador the water comes differently, but the rule is the same. We restore what can be saved, replace what cannot, and leave the house closed against the weather before the interior finishes go back in."
+        ]
+      },
+      "emergency-repairs": {
+        "title": "Emergency Repairs",
+        "summary": "Make the house safe after a storm, a leak, or a failure in the frame, then plan the lasting repair.",
+        "imageAlt": "House interior opened up during a structural repair",
+        "lede": "When a roof opens or a wall moves, the first job is to stop the damage. The second is a repair that will still be sound next year.",
+        "paragraphs": [
+          "Emergency repairs cover storm openings, active leaks, and framing that is no longer safe to leave. We dry the building in, shore what has to be held, and keep water out of the rooms that are still in use.",
+          "Connecticut winters and coastal wind make this a regular call. Ecuador’s heavy rain does the same to roofs and exterior walls. Tell us what failed, where the house is, and whether anyone is still living in it.",
+          "A temporary cover is not the finished job. Once the house is stable we price the permanent framing, roofing, or restoration so you are not living under a patch."
+        ]
+      }
+    }
+  },
+  "About": {
+    "eyebrow": "Who we are",
+    "title": "A construction company for Connecticut and Ecuador",
+    "lede": "Morocho Construction builds, restores, and frames houses for clients in both places. This page is the first sketch of that story.",
+    "draftNote": "This company story is a draft for the first sketch. It will be rewritten when the brand manual arrives.",
+    "storyTitle": "The work",
+    "story": [
+      "We take the structural side of a house seriously: wood framing, the roof over it, and the repairs that show up when either one fails. Remodeling and restoration sit on that same work, because a new room is only as good as the frame that carries it.",
+      "Clients come to us from Connecticut and from Ecuador. The crews know both, so a family that lives in one place and holds a house in the other can talk to the same company."
+    ],
+    "craftTitle": "How we take a job",
+    "craft": [
+      "We start with the house as it is. That means looking at the frame, the roof, and the water before we talk about finishes. If something is unsafe, we say so and we stabilize it first.",
+      "Estimates name the service, the place, and the scope we can see. If opening a wall changes the work, we stop and tell you before the extra lumber is cut."
+    ],
+    "areasTitle": "Where the work is",
+    "connecticut": "In Connecticut we frame, reroof, remodel, restore, and answer emergency calls on houses across the state.",
+    "ecuador": "In Ecuador we build, restore, and frame, and we bring the same sequence of work to projects there."
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Talk with Morocho Construction",
+    "lede": "Write from Connecticut or from Ecuador. Tell us the town, the service, and what the house is doing.",
+    "note": "The phone numbers and email on this page are placeholders for the draft. They will be replaced with the company’s real contact details.",
+    "connecticut": "Connecticut, United States",
+    "ecuador": "Ecuador",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email"
+  },
+  "ContactForm": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "zone": "Where is the project?",
+    "message": "Message",
+    "submit": "Send message",
+    "zonePlaceholder": "Select a place",
+    "connecticut": "Connecticut",
+    "ecuador": "Ecuador",
+    "successTitle": "Message ready",
+    "successBody": "This draft checks the form and stops here. Email delivery will be connected when the company has a domain and a mailbox.",
+    "errors": {
+      "name": "Enter your name.",
+      "email": "Enter a valid email.",
+      "phone": "Enter a phone number.",
+      "zone": "Select Connecticut or Ecuador.",
+      "message": "Write at least a short description of the project."
+    }
+  },
+  "Estimate": {
+    "eyebrow": "Estimate",
+    "title": "Request an estimate",
+    "lede": "Tell us the service, whether the house is in Connecticut or Ecuador, and what you need done. We use this to prepare the next conversation."
+  },
+  "EstimateForm": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "zone": "Project location",
+    "service": "Service",
+    "city": "Town or city",
+    "message": "Describe the project",
+    "submit": "Request an Estimate",
+    "zonePlaceholder": "Select a place",
+    "servicePlaceholder": "Select a service",
+    "connecticut": "Connecticut",
+    "ecuador": "Ecuador",
+    "successTitle": "Estimate request noted",
+    "successBody": "This draft validates the request and shows this confirmation. It does not send email yet. That step waits for a real mailbox.",
+    "errors": {
+      "name": "Enter your name.",
+      "email": "Enter a valid email.",
+      "phone": "Enter a phone number.",
+      "zone": "Select Connecticut or Ecuador.",
+      "service": "Select a service.",
+      "message": "Describe the project in a few sentences."
+    }
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "body": "That address is not on this site. Go back to the homepage or look through the services.",
+    "home": "Back to home"
+  }
+}
